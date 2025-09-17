@@ -1,0 +1,16 @@
+{
+  "name": "benny_sings",
+  "version": "1.0.0",
+  "description": "Tribute Page for Benny Sings",
+  "license": "MIT",
+  "author": "Bill Nagbe",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  }
+}
